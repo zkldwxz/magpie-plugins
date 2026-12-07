@@ -75,7 +75,7 @@
   "dependencies": {
     "@agentclientprotocol/sdk": "2.1.0",
     "ignore": "7.0.14",
-    "ws": "8.22.0",
+    "ws": "8.23.0",
     "zod": "4.6.7"
   },
   "optionalDependencies": {
